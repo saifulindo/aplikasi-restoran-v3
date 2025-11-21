@@ -1,0 +1,4 @@
+Makanan;Nasi Goreng;25000.0;Gorengan
+Minuman;Es Teh;5000.0;Dingin
+Diskon;Promo Merdeka;2000.0;Promo
+Diskon;Promo Hari Guru;5000.0;Promo

@@ -1,0 +1,14 @@
+
+=== STRUK PEMBAYARAN ===
+Nasi Goreng : Rp 25000.0
+Es Teh : Rp 5000.0
+Promo Hari Guru : -Rp 5000.0
+------------------------
+Subtotal Item: 	Rp 30000.0
+Pajak (10%): 	Rp 3000.0
+Biaya Layanan: 	Rp 20000.0
+Total Diskon: 	-Rp 5000.0
+------------------------
+TOTAL BAYAR: 	Rp 48000.0
+========================
+
